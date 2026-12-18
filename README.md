@@ -63,18 +63,22 @@ payload. treat upstream raknet source (4.x) as a map for framing and the
 reliability layer — but expect roblox's CC modifications and their custom
 payload format above `ID_USER_PACKET_ENUM`.
 
-## the scanner
+## examples
 
-`src/raknet_inventory.cpp` — zero-dependency, works on stripped PE and ELF:
+runnable code:
 
-```bash
-g++ -std=c++17 -O2 -o raknet_inventory src/raknet_inventory.cpp
-./raknet_inventory <game-binary> [out.json]
+```
+examples/raknet_scan_minimal.cpp  the 30-line "does this game embed raknet" check
+examples/datagram_parse.cpp       raknet datagram framing, parsed by hand
 ```
 
-reports: categorized string hits, RTTI type inventory (MSVC + itanium),
-connection-lifecycle message IDs. no symbols needed — everything is
-string/RTTI based.
+```bash
+g++ -O2 -o scan examples/raknet_scan_minimal.cpp
+./scan libroblox.so   # or any game binary
+```
+
+the full inventory scanner (RTTI types + message IDs, JSON out) is
+`src/raknet_inventory.cpp` — same zero dependencies.
 
 ## license
 
