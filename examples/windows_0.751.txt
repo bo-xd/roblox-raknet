@@ -1,0 +1,44 @@
+[*] ../RobloxPlayerBeta_decrypted.exe: 153406464 bytes (PE)
+    core            50 hits
+    congestion       3 hits
+    reliability      4 hits
+    lifecycle        6 hits
+    stats            6 hits
+    integration      8 hits
+    crypto           4 hits
+    stripped-subs     0 hits
+
+== RakNet RTTI types (25) ==
+    .?AV?$_Ref_count@UEarlyAuthData@Security@RBX@@@std@@
+    .?AV?$_Ref_count@URakNetSocket@RakNet@@@std@@
+    .?AV?$_Ref_count@VRakPeerInterface@RakNet@@@std@@
+    .?AV?$_Ref_count_obj2@VRakPeer@RakNet@@@std@@
+    .?AVBitStream@RakNet@@
+    .?AVCCRakNetBase@RakNet@@
+    .?AVCCRakNetSlidingWindow2@RakNet@@
+    .?AVCCRakNetSlidingWindow@RakNet@@
+    .?AVChatSenderImpl@Network@RBX@@
+    .?AVCommands@RakNetIpv6Retry@Network@RBX@@
+    .?AVHost@RakNetIpv6Retry@Network@RBX@@
+    .?AVIChatSender@RBX@@
+    .?AVIFactory@NetworkBase@RBX@@
+    .?AVRakNetClientConnection@Network@RBX@@
+    .?AVRakNetConnection@Network@RBX@@
+    .?AVRakNetFactory@NetworkBase@RBX@@
+    .?AVRakPeer@RakNet@@
+    .?AVRakPeerCommands@?A0xc9b16ac2@Network@RBX@@
+    .?AVRakPeerCrypto@Security@RBX@@
+    .?AVRakPeerInterface@RakNet@@
+    .?AVSessionCrypto@Security@RBX@@
+    NetBase@RakNet@@
+    NetSlidingWindow2@RakNet@@
+    NetSlidingWindow@RakNet@@
+    NetSocket@RakNet@@@std@@
+
+== connection-lifecycle message IDs (5) ==
+    ID_MAX_CONNECTIONS
+    ID_DISCONNECTION_NOTIFICATION
+    ID_CONNECTION_LOST
+    ID_CONNECTION_REQUEST_ACCEPTED
+    ID_NEW_INCOMING_CONNECTION
+[*] wrote examples/windows_0.751.json

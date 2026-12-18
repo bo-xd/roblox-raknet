@@ -1,0 +1,32 @@
+[*] /tmp/opencode/sober_client/lib/x86_64/libroblox.so: 118268784 bytes (ELF)
+    core            52 hits
+    congestion       3 hits
+    reliability      4 hits
+    lifecycle        5 hits
+    stats            6 hits
+    integration      5 hits
+    crypto           4 hits
+    stripped-subs     0 hits
+
+== RakNet RTTI types (14) ==
+    N3RBX11NetworkBase13RakNetFactoryE
+    N3RBX7Network16RakNetConnectionE
+    N3RBX7Network22RakNetClientConnectionE
+    N6RakNet12CCRakNetBaseE
+    N6RakNet12RakNetSocketEE27__shared_ptr_default_deleteIS2_S2_EE
+    N6RakNet12RakNetSocketENS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocatorIS
+    N6RakNet16RakPeerInterfaceE
+    N6RakNet16RakPeerInterfaceEE27__shared_ptr_default_deleteIS2_S2_EE
+    N6RakNet16RakPeerInterfaceENS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocat
+    N6RakNet21CCRakNetSlidingWindowE
+    N6RakNet22CCRakNetSlidingWindow2E
+    N6RakNet7RakPeerE
+    N6RakNet7RakPeerENS_9allocatorIS2_EEEE
+    N6RakNet9BitStreamE
+
+== connection-lifecycle message IDs (4) ==
+    ID_NEW_INCOMING_CONNECTION
+    ID_CONNECTION_REQUEST_ACCEPTED
+    ID_CONNECTION_LOST
+    ID_DISCONNECTION_NOTIFICATION
+[*] wrote examples/android_2.750.json
